@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gexf version="1.2" xmlns="http://www.gexf.net/1.2draft" xmlns:viz="http:///www.gexf.net/1.1draft/viz">
+  <meta/>
+  <graph defaultedgetype="directed">
+    <attributes class="node">
+      <attribute id="Label" title="Label" type="string"/>
+      <attribute id="gender" title="gender" type="string"/>
+      <attribute id="role" title="role" type="string"/>
+      <attribute id="city" title="city" type="string"/>
+      <attribute id="confession" title="confession" type="string"/>
+      <attribute id="latitude" title="latitude" type="double"/>
+      <attribute id="longitude" title="longitude" type="double"/>
+      <attribute id="rawSize" title="rawSize" type="integer"/>
+    </attributes>
+    <attributes class="edge">
+      <attribute id="Type" title="Type" type="string"/>
+      <attribute id="first_date" title="first_date" type="string"/>
+      <attribute id="last_date" title="last_date" type="string"/>
+      <attribute id="surviving_text_count" title="surviving_text_count" type="integer"/>
+      <attribute id="catalogue_reference_only_count" title="catalogue_reference_only_count" type="integer"/>
+      <attribute id="rawWeight" title="rawWeight" type="integer"/>
+    </attributes>
+    <nodes>
+      <node id="P017" label="P017">
+        <attvalues>
+          <attvalue for="Label" value="Magdalena Frisch"/>
+          <attvalue for="gender" value="woman"/>
+          <attvalue for="role" value="merchant"/>
+          <attvalue for="city" value="Basel"/>
+          <attvalue for="confession" value="Reformed"/>
+          <attvalue for="latitude" value="47.5596"/>
+          <attvalue for="longitude" value="7.5886"/>
+          <attvalue for="rawSize" value="40"/>
+        </attvalues>
+        <viz:color r="148" g="189" b="113"/>
+        <viz:size value="40"/>
+        <viz:position x="11.63182258605957" y="-2.5277438163757324"/>
+      </node>
+      <node id="P015" label="P015">
+        <attvalues>
+          <attvalue for="Label" value="Clara Mair"/>
+          <attvalue for="gender" value="woman"/>
+          <attvalue for="role" value="noble patron"/>
+          <attvalue for="city" value="Innsbruck"/>
+          <attvalue for="confession" value="Catholic"/>
+          <attvalue for="latitude" value="47.2692"/>
+          <attvalue for="longitude" value="11.4041"/>
+          <attvalue for="rawSize" value="10"/>
+        </attvalues>
+        <viz:color r="148" g="189" b="113"/>
+        <viz:size value="10"/>
+        <viz:position x="259.0491943359375" y="187.81094360351562"/>
+      </node>
+      <node id="P018" label="P018">
+        <attvalues>
+          <attvalue for="Label" value="Caspar Hummel"/>
+          <attvalue for="gender" value="man"/>
+          <attvalue for="role" value="printer and publisher"/>
+          <attvalue for="city" value="Basel"/>
+          <attvalue for="confession" value="Reformed"/>
+          <attvalue for="latitude" value="47.5596"/>
+          <attvalue for="longitude" value="7.5886"/>
+          <attvalue for="rawSize" value="16"/>
+        </attvalues>
+        <viz:color r="142" g="87" b="181"/>
+        <viz:size value="16"/>
+        <viz:position x="76.36183166503906" y="-120.83260345458984"/>
+      </node>
+      <node id="P019" label="P019">
+        <attvalues>
+          <attvalue for="Label" value="Dorothea Blum"/>
+          <attvalue for="gender" value="woman"/>
+          <attvalue for="role" value="humanist scholar"/>
+          <attvalue for="city" value="Basel"/>
+          <attvalue for="confession" value="reform-minded"/>
+          <attvalue for="latitude" value="47.5596"/>
+          <attvalue for="longitude" value="7.5886"/>
+          <attvalue for="rawSize" value="16"/>
+        </attvalues>
+        <viz:color r="148" g="189" b="113"/>
+        <viz:size value="16"/>
+        <viz:position x="-168.7195587158203" y="39.01047134399414"/>
+      </node>
+      <node id="P031" label="P031">
+        <attvalues>
+          <attvalue for="Label" value="Sabina Lorenz"/>
+          <attvalue for="gender" value="woman"/>
+          <attvalue for="role" value="bookseller"/>
+          <attvalue for="city" value="Frankfurt"/>
+          <attvalue for="confession" value="reform-minded"/>
+          <attvalue for="latitude" value="50.1109"/>
+          <attvalue for="longitude" value="8.6821"/>
+          <attvalue for="rawSize" value="10"/>
+        </attvalues>
+        <viz:color r="148" g="189" b="113"/>
+        <viz:size value="10"/>
+        <viz:position x="-12.361639022827148" y="102.59915161132812"/>
+      </node>
+    </nodes>
+    <edges>
+      <edge id="31" source="P015" target="P017" weight="3" label="3">
+        <attvalues>
+          <attvalue for="Type" value="Directed"/>
+          <attvalue for="first_date" value="1518-10-01"/>
+          <attvalue for="last_date" value="1524-12-15"/>
+          <attvalue for="surviving_text_count" value="3"/>
+          <attvalue for="catalogue_reference_only_count" value="0"/>
+          <attvalue for="rawWeight" value="3"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="33" source="P017" target="P018" weight="7" label="7">
+        <attvalues>
+          <attvalue for="Type" value="Directed"/>
+          <attvalue for="first_date" value="1520-01-02"/>
+          <attvalue for="last_date" value="1535-06-10"/>
+          <attvalue for="surviving_text_count" value="7"/>
+          <attvalue for="catalogue_reference_only_count" value="0"/>
+          <attvalue for="rawWeight" value="7"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="34" source="P017" target="P019" weight="5" label="5">
+        <attvalues>
+          <attvalue for="Type" value="Directed"/>
+          <attvalue for="first_date" value="1524-07-04"/>
+          <attvalue for="last_date" value="1533-10-25"/>
+          <attvalue for="surviving_text_count" value="5"/>
+          <attvalue for="catalogue_reference_only_count" value="0"/>
+          <attvalue for="rawWeight" value="5"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="35" source="P017" target="P031" weight="4" label="4">
+        <attvalues>
+          <attvalue for="Type" value="Directed"/>
+          <attvalue for="first_date" value="1519-11-25"/>
+          <attvalue for="last_date" value="1534-10-18"/>
+          <attvalue for="surviving_text_count" value="4"/>
+          <attvalue for="catalogue_reference_only_count" value="0"/>
+          <attvalue for="rawWeight" value="4"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="37" source="P018" target="P017" weight="4" label="4">
+        <attvalues>
+          <attvalue for="Type" value="Directed"/>
+          <attvalue for="first_date" value="1522-04-03"/>
+          <attvalue for="last_date" value="1531-07-24"/>
+          <attvalue for="surviving_text_count" value="4"/>
+          <attvalue for="catalogue_reference_only_count" value="0"/>
+          <attvalue for="rawWeight" value="4"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="40" source="P019" target="P017" weight="3" label="3">
+        <attvalues>
+          <attvalue for="Type" value="Directed"/>
+          <attvalue for="first_date" value="1526-10-05"/>
+          <attvalue for="last_date" value="1532-12-19"/>
+          <attvalue for="surviving_text_count" value="2"/>
+          <attvalue for="catalogue_reference_only_count" value="1"/>
+          <attvalue for="rawWeight" value="3"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+    </edges>
+  </graph>
+</gexf>
